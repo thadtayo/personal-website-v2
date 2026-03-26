@@ -1,65 +1,126 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="mx-auto max-w-2xl px-6 py-16 sm:py-24">
+      <header>
+        <h1 className="text-2xl font-semibold tracking-tight text-zinc-900">
+          Thad Tayo
+        </h1>
+        <p className="mt-2 text-base text-zinc-500 leading-relaxed">
+          Fractional CTO, founder, and AI systems builder.
+        </p>
+        <p className="mt-4 text-base text-zinc-600 leading-relaxed">
+          I help startups and growth-stage companies build technical strategy,
+          ship product, and scale engineering teams. Most of my work sits at the
+          intersection of product engineering, AI/ML systems, and operations.
+        </p>
+      </header>
+
+      <hr className="my-12 border-zinc-100" />
+
+      <section>
+        <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-400 font-mono">
+          Work
+        </h2>
+
+        <div className="mt-8 space-y-12">
+          <div>
+            <h3 className="text-lg font-medium text-zinc-900">
+              Co-Founder &amp; CTO, Ferris
+            </h3>
+            <p className="mt-2 text-base text-zinc-600 leading-relaxed">
+              Building in the Architecture, Engineering, and Construction (AEC)
+              space enabling firms to streamline their custom processes through
+              our custom build environment for workflow automation. Fully
+              bootstrapped and profitable.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-lg font-medium text-zinc-900">
+              Founder, Bloom Technologies
+            </h3>
+            <p className="mt-1 text-sm text-zinc-500">5+ years</p>
+            <p className="mt-2 text-base text-zinc-600 leading-relaxed">
+              Solo tech consulting agency focused on building and scaling
+              products for startups and mid-market companies. Offering
+              fractional CTO services, AI guidance and implementation,
+              operations automation, and more.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-lg font-medium text-zinc-900">
+              Fractional CTO, Trend Companies
+            </h3>
+            <p className="mt-2 text-base text-zinc-600 leading-relaxed">
+              Driving technology strategy and shipping high-ROI internal
+              products for a high-growth, 100-person influencer management
+              company.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-lg font-medium text-zinc-900">
+              Fractional CTO, EboxSecure
+            </h3>
+            <p className="mt-2 text-base text-zinc-600 leading-relaxed">
+              Leading technical strategy and engineering execution for a
+              smart-locker logistics platform. Architecting systems for
+              real-time device management, last-mile delivery orchestration, and
+              partner integrations.
+            </p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </section>
+
+      <hr className="my-12 border-zinc-100" />
+
+      <section>
+        <h2 className="text-sm font-semibold uppercase tracking-wide text-zinc-400 font-mono">
+          Differentiators
+        </h2>
+        <ul className="mt-4 space-y-2 text-sm text-zinc-500">
+          <li>
+            I ship. I do NOT believe in &quot;strategy&quot; alone. Strategy is
+            only useful if it becomes working software.
+          </li>
+          <li>
+            Founder experience. I understand the constraints startups operate
+            under.
+          </li>
+          <li>
+            Full-stack range. Comfortable from infrastructure to product design
+            to choosing a CRM.
+          </li>
+          <li>
+            AI-native builder. Integrating AI into real products, not demos.
+          </li>
+        </ul>
+      </section>
+
+      <hr className="my-12 border-zinc-100" />
+
+      <footer className="text-base text-zinc-600">
+        <a
+          href="mailto:thad@bloomtechnologies.co"
+          className="text-zinc-900 font-medium hover:underline"
+        >
+          thad@bloomtechnologies.co
+        </a>
+        <span className="mx-2 text-zinc-300">&middot;</span>
+        <a
+          href="https://linkedin.com/in/thad-tayo"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-zinc-900 font-medium hover:underline"
+        >
+          LinkedIn
+        </a>
+        <span className="mx-2 text-zinc-300">&middot;</span>
+        <a href="/links" className="text-zinc-900 font-medium hover:underline">
+          Links
+        </a>
+      </footer>
     </div>
   );
 }
