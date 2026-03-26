@@ -9,9 +9,8 @@ export default function Home() {
           Fractional CTO, founder, and AI systems builder.
         </p>
         <p className="mt-4 text-base text-zinc-600 leading-relaxed">
-          I help startups and growth-stage companies build technical strategy,
-          ship product, and scale engineering teams. Most of my work sits at the
-          intersection of product engineering, AI/ML systems, and operations.
+          I build products for startups and internal tools for scaling
+          companies. The common denominator for both is growth, not tech.
         </p>
       </header>
 
@@ -28,10 +27,10 @@ export default function Home() {
               Co-Founder &amp; CTO, Ferris
             </h3>
             <p className="mt-2 text-base text-zinc-600 leading-relaxed">
-              Building in the Architecture, Engineering, and Construction (AEC)
-              space enabling firms to streamline their custom processes through
-              our custom build environment for workflow automation. Fully
-              bootstrapped and profitable.
+              Workflow automation platform for Architecture, Engineering, and
+              Construction firms. Hosts a build environment where firms turn
+              their custom processes into automated workflows. Bootstrapped and
+              profitable.
             </p>
           </div>
 
@@ -41,10 +40,9 @@ export default function Home() {
             </h3>
             <p className="mt-1 text-sm text-zinc-500">5+ years</p>
             <p className="mt-2 text-base text-zinc-600 leading-relaxed">
-              Solo tech consulting agency focused on building and scaling
-              products for startups and mid-market companies. Offering
-              fractional CTO services, AI guidance and implementation,
-              operations automation, and more.
+              Solo consulting practice. Fractional CTO work, product
+              engineering, Ops and systems automation, and practical AI
+              implementation for startups and mid-market companies.
             </p>
           </div>
 
@@ -53,9 +51,9 @@ export default function Home() {
               Fractional CTO, Trend Companies
             </h3>
             <p className="mt-2 text-base text-zinc-600 leading-relaxed">
-              Driving technology strategy and shipping high-ROI internal
-              products for a high-growth, 100-person influencer management
-              company.
+              Technical leadership for a 100-person influencer management
+              company. Building the internal tools the entire organization runs
+              on.
             </p>
           </div>
 
@@ -64,10 +62,9 @@ export default function Home() {
               Fractional CTO, EboxSecure
             </h3>
             <p className="mt-2 text-base text-zinc-600 leading-relaxed">
-              Leading technical strategy and engineering execution for a
-              smart-locker logistics platform. Architecting systems for
-              real-time device management, last-mile delivery orchestration, and
-              partner integrations.
+              Secure package delivery platform. Integrates with all major
+              carriers and Shopify stores. Built the product and shaped
+              go-to-market.
             </p>
           </div>
         </div>
@@ -81,19 +78,18 @@ export default function Home() {
         </h2>
         <ul className="mt-4 space-y-2 text-sm text-zinc-500">
           <li>
-            I ship. I do NOT believe in &quot;strategy&quot; alone. Strategy is
-            only useful if it becomes working software.
+            I ship. Strategy is only useful if it becomes working software.
           </li>
           <li>
-            Founder experience. I understand the constraints startups operate
-            under.
+            Founder experience. I know what it takes to build something from
+            nothing with real constraints.
           </li>
           <li>
-            Full-stack range. Comfortable from infrastructure to product design
-            to choosing a CRM.
+            Full-stack range. Infrastructure, product, go-to-market, operations.
+            Whatever needs to get done.
           </li>
           <li>
-            AI-native builder. Integrating AI into real products, not demos.
+            AI where it counts. Integrating AI into real products, not demos.
           </li>
         </ul>
       </section>
