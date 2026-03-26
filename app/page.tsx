@@ -6,7 +6,7 @@ export default function Home() {
           Thad Tayo
         </h1>
         <p className="mt-2 text-base text-zinc-500 leading-relaxed">
-          Fractional CTO, founder, and AI systems builder.
+          Founder, fractional CTO, and builder.
         </p>
         <p className="mt-4 text-base text-zinc-600 leading-relaxed">
           I build products for startups and internal tools for scaling
@@ -40,9 +40,8 @@ export default function Home() {
             </h3>
             <p className="mt-1 text-sm text-zinc-500">5+ years</p>
             <p className="mt-2 text-base text-zinc-600 leading-relaxed">
-              Solo consulting practice. Fractional CTO work, product
-              engineering, Ops and systems automation, and practical AI
-              implementation for startups and mid-market companies.
+              Solo consulting practice for startups and mid-market companies.
+              Part builder, part advisor.
             </p>
           </div>
 

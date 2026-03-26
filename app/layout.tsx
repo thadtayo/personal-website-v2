@@ -14,8 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Thad Tayo",
-  description:
-    "Tech leader, fractional CTO, founder, and AI systems builder.",
+  description: "Founder, fractional CTO, builder.",
 };
 
 export default function RootLayout({
